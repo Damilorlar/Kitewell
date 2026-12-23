@@ -1,6 +1,6 @@
 [workspace]
 resolver = "2"
-members = ["kitewell"]
+members = ["kitewell", "examples/registry_gate"]
 
 [profile.release]
 opt-level = "z"
